@@ -243,3 +243,5 @@ html.past-hero .bgx-soft{opacity:1}
 .care-disc{overflow-wrap:normal}
 @media (max-width:480px){.sp-price{grid-template-columns:minmax(0,1fr)!important;row-gap:10px}.sp-badge{justify-self:start;max-width:100%;white-space:normal}}
 .care-disc,.sp-badge{color:#b6fbe0!important;background:rgba(52,211,153,.1)!important}
+.st-hint{left:14px!important;right:auto!important;top:auto!important;bottom:18px;text-align:left}
+@media (max-width:640px){.st-hint{display:none}}
