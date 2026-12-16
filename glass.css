@@ -239,3 +239,7 @@ html.past-hero .bgx-soft{opacity:1}
 @media (min-width:981px){.sp-stage{grid-template-columns:minmax(0,1.45fr) minmax(0,.85fr)!important;gap:clamp(24px,3vw,48px)!important;align-items:start}}
 @media (max-width:1279px){.st{grid-template-columns:minmax(0,1fr)}.st-card{margin:0 16px 16px}}
 .hdr.past,.hdr.on-dark.scrolled,.hdr.scrolled{background:linear-gradient(180deg,rgba(10,8,6,.96) 0%,rgba(10,8,6,.93) 80%,rgba(10,8,6,0) 100%)!important;-webkit-mask-image:linear-gradient(180deg,#000 84%,transparent);mask-image:linear-gradient(180deg,#000 84%,transparent)}
+.sp-badge{overflow-wrap:normal;white-space:nowrap}
+.care-disc{overflow-wrap:normal}
+@media (max-width:480px){.sp-price{grid-template-columns:minmax(0,1fr)!important;row-gap:10px}.sp-badge{justify-self:start;max-width:100%;white-space:normal}}
+.care-disc,.sp-badge{color:#b6fbe0!important;background:rgba(52,211,153,.1)!important}
