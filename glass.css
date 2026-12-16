@@ -245,3 +245,7 @@ html.past-hero .bgx-soft{opacity:1}
 .care-disc,.sp-badge{color:#b6fbe0!important;background:rgba(52,211,153,.1)!important}
 .st-hint{left:14px!important;right:auto!important;top:auto!important;bottom:18px;text-align:left}
 @media (max-width:640px){.st-hint{display:none}}
+/* legal pages */
+.legal-top{background:linear-gradient(180deg,rgba(10,8,6,.85),rgba(10,8,6,0))!important}
+.legal-doc .co{background:rgba(12,10,8,.55)!important;border-color:var(--gb)!important}
+.legal-page .lang-switch button[aria-pressed="true"]{color:#f6f1e6!important}
