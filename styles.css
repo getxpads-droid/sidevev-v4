@@ -724,3 +724,11 @@ img{height:auto}
 @media (max-width:480px){.sp-prices{grid-template-columns:minmax(0,1fr);gap:20px}.sp-price{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:14px}.sp-price-l{grid-column:1/-1}.sp-price-v{flex-direction:row;align-items:baseline;gap:10px;flex-wrap:wrap}.sp-badge{justify-self:start}}
 @media (min-width:1001px) and (max-width:1240px){.care-disc{font-size:10.5px;padding:5px 8px}}
 @media (max-width:360px){.sp-price{grid-template-columns:minmax(0,1fr);row-gap:10px}.sp-badge{font-size:11.5px}}
+
+/* installment info note (v3.8 / v4.3) */
+.inst-note{font-size:14px;line-height:1.55;max-width:100%;overflow-wrap:anywhere}
+.inst-note-pricing{margin:clamp(20px,2.5vw,28px) 0 0;padding:14px 18px;border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:12px;color:var(--ink2);background:transparent}
+.inst-note-pricing + .helper{margin-top:clamp(28px,3.5vw,44px)}
+.inst-note-sp{margin:16px 0 0;padding:11px 14px;border:1px solid rgba(246,241,230,.18);border-left:3px solid #c9e36b;border-radius:10px;font-size:13.5px;color:rgba(246,241,230,.86)}
+.sheet-inst{margin-top:8px;margin-bottom:0}
+@media (max-width:420px){.inst-note-pricing{padding:12px 14px;font-size:13.5px}}
