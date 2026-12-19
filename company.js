@@ -5,11 +5,11 @@
    Leave a value starting with "[" to keep showing the placeholder.
    ===================================================================== */
 window.COMPANY = {
-  name:    "[Firmanavn]",   // legal company name, e.g. the ENK registered in Brønnøysund
-  orgnr:   "[Org.nr.]",     // organisation number
-  address: "[Adresse]",     // street address, postcode and city
-  phone:   "[Telefon]",
-  email:   "[E-post]",
+  name:    "BABOI SIKTNORGE ENK",   // legal company name, e.g. the ENK registered in Brønnøysund
+  orgnr:   "938 774 188",     // organisation number
+  address: "Ekornrudvegen 30, 2052 Jessheim",     // street address, postcode and city
+  phone:   "+47 409 66 449",
+  email:   "vabon.ecom.srl@gmail.com",
   brand:   "Sidevev"        // service / brand name
 };
 
